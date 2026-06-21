@@ -58,6 +58,7 @@ export function LoginForm() {
         <div className="mx-auto w-12 h-12 bg-rose-50 rounded-full flex items-center justify-center mb-2">
           <div className="w-6 h-6 border-2 border-rose-400 rounded-full" />
         </div>
+        <p className="text-sm font-semibold text-rose-500 uppercase tracking-widest mb-2">Sharp Beauty System</p>
         <CardTitle className="text-2xl font-normal text-slate-700">
           {isSignUp ? "Criar Nova Conta" : "Bem-vinda de volta"}
         </CardTitle>

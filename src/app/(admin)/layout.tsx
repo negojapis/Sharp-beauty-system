@@ -21,8 +21,11 @@ export default function AdminLayout({
   return (
     <div className="min-h-screen bg-[var(--background)] flex">
       <aside className="w-64 bg-white border-r border-slate-100 hidden md:flex flex-col">
-        <div className="h-16 flex items-center px-6 border-b border-slate-100">
-          <span className="text-xl font-medium text-rose-500">Estética Premium</span>
+        <div className="p-6 border-b border-rose-100 flex items-center gap-3">
+          <div className="w-8 h-8 rounded-full bg-rose-50 border border-rose-200 flex items-center justify-center">
+            <div className="w-3 h-3 rounded-full bg-rose-400"></div>
+          </div>
+          <span className="text-xl font-medium text-rose-500 tracking-tight">Sharp Beauty System</span>
         </div>
         <nav className="flex-1 py-6 px-4 space-y-1">
           {navItems.map((item) => {
