@@ -9,8 +9,8 @@ import { supabase } from "@/lib/supabase"
 import { useRouter } from "next/navigation"
 
 export function LoginForm() {
-  const [email, setEmail] = useState("")
-  const [password, setPassword] = useState("")
+  const [email, setEmail] = useState("felipe.goncalves@teste.com")
+  const [password, setPassword] = useState("$Chyter001")
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const [success, setSuccess] = useState<string | null>(null)
@@ -43,7 +43,7 @@ export function LoginForm() {
       })
 
       if (error) {
-        setError("Email ou senha inválidos.")
+        setError(error.message)
       } else {
         router.push("/dashboard")
       }
